@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# Same experiment grid as experiment_set.sh, but with 16 GiB payloads
-# (ycsb_{a,d,e}_large.toml: 4,194,304 records × 4096 B). CSV names use the
+# Same experiment grid as experiment_set.sh, but with 8 GiB payloads
+# (ycsb_{a,b,c,d,e}_large.toml: 2,097,152 records × 4096 B). CSV names use the
 # _large workload stem, so they do not collide with results from experiment_set.sh.
 #
 # Preload is saved once per engine/type under EXPERIMENT_PRELOAD_SNAPSHOT_DIR
@@ -91,7 +91,7 @@ STORAGE_ENGINES=(lmdb_nolock)
 ALL_HARD_EXPERIMENT_TYPES=(engine partitioned repartitioning lock_stripping range_lock_stripping)
 
 
-WORKLOADS=(ycsb_d_large.toml ycsb_e_large.toml)
+WORKLOADS=(ycsb_b_large.toml ycsb_c_large.toml ycsb_d_large.toml ycsb_e_large.toml)
 
 TEST_WORKERS="4,8,12,16"
 THINKING_TIMES=(20000)

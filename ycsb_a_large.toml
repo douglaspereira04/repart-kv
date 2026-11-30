@@ -1,7 +1,7 @@
 # YCSB-A mix (50% read / 50% update, Zipfian).
-# Payload: 4,194,304 records * 4096 B = 16 GiB of values.
+# Payload: 2,097,152 records * 4096 B = 8 GiB of values.
 # The original ycsb_a.toml is 1M records with gen_values=false (1 KiB default).
-workload.n_records = 4194304
+workload.n_records = 2097152
 workload.n_operations = 10000000
 
 workload.key_seed = 1908944376

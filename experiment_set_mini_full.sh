@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Same experiment grid as experiment_set.sh, but with mini payloads
-# (ycsb_{a,d,e}_mini.toml: 10240 records). CSV names use the _mini workload
+# (ycsb_{a,b,c,d,e}_mini.toml: 10240 records). CSV names use the _mini workload
 # stem, so they do not collide with results from experiment_set.sh.
 
 _EXPERIMENT_SET_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -83,7 +83,7 @@ STORAGE_ENGINES=(leveldb lmdb lmdb_nolock)
 ALL_HARD_EXPERIMENT_TYPES=(engine partitioned repartitioning lock_stripping range_lock_stripping)
 
 
-WORKLOADS=(ycsb_d_mini.toml ycsb_e_mini.toml)
+WORKLOADS=(ycsb_b_mini.toml ycsb_c_mini.toml ycsb_d_mini.toml ycsb_e_mini.toml)
 
 TEST_WORKERS="4,8,12,16"
 THINKING_TIMES=(20000)
